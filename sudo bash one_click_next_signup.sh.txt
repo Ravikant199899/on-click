@@ -1,0 +1,8 @@
+sudo bash one_click_next_signup.sh \
+  PROJECT_DIR=/opt/next-signup \
+  APP_NAME=next-signup \
+  APP_PORT=3000 \
+  NODE_MAJOR=20 \
+  RUN_USER=ubuntu \
+  OVERWRITE=1 \
+  CREATE_SYSTEMD=1
